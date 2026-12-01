@@ -1,0 +1,12 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Porter Management App",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Porter",
+  "start_url": "/",
+  "theme_color": "#10243a",
+  "description": "Search Porter Codes, find names, add to list and copy all offline."
+}
