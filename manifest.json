@@ -1,12 +1,27 @@
+
 {
   "background_color": "#ffffff",
   "dir": "ltr",
   "display": "standalone",
-  "name": "Porter Management App",
+  "name": "United Movement Company (UMC) Porter Management App",
   "orientation": "any",
-  "scope": "/",
-  "short_name": "Porter",
-  "start_url": "/",
+  "scope": "/porter-management-app/",
+  "short_name": "UMC Porter",
+  "start_url": "/porter-management-app/",
   "theme_color": "#10243a",
-  "description": "Search Porter Codes, find names, add to list and copy all offline."
+  "description": "Search Porter Codes, find names, add to list and copy all offline.",
+  "icons": [
+    {
+      "src": "icons/launchericon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/launchericon-512x5122.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
